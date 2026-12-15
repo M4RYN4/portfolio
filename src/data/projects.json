@@ -1,0 +1,178 @@
+[
+    {
+        "id": 1,
+        "title": "Custom Gift Form",
+        "image": "src/images/gift-form.png",
+        "imageAlt": "Screenshot of Custom Gift Form project",
+        "technologies": ["html", "css", "bootstrap", "jquery", "javascript", "accessibility"],
+        "description": "A fully accessible, responsive multi-step form for creating custom gift orders. Built with Bootstrap 5 for layout and styling, enhanced with jQuery for dynamic interactions, and conforming to WCAG 2.1 Level AA and AODA standards with robust client & server-side validation.",
+        "features": [
+            "Bootstrap 5 framework for responsive, mobile-first layout",
+            "Screen reader compatible (NVDA, JAWS) with semantic HTML & ARIA",
+            "Real-time client-side validation with clear error messaging",
+            "Server-side validation ensures data integrity",
+            "jQuery for DOM manipulation and enhanced interactivity",
+            "Clean, user-friendly interface with success/error states"
+        ],
+        "liveUrl": "https://m4ryn4.github.io/Gift-Form/",
+        "githubUrl": "https://github.com/M4RYN4/Gift-Form",
+        "isLive": true
+    },
+    {
+        "id": 2,
+        "title": "Random (Tic Tac Toe) Game",
+        "image": "src/images/tic-tac-toe.png",
+        "imageAlt": "Screenshot of Tic-Tac-Toe game with X's and O's",
+        "technologies": ["html",  "css", "flexbox", "javascript"],
+        "description": "Classic Tic-Tac-Toe game. Built with vanilla JavaScript to demonstrate core logic, state management, and event handling. Includes round tracking to see who wins each round.",
+        "features": [
+            "Two-player gameplay: X always plays first against the computer",
+            "Round tracking: 'Next Round' starts fresh while keeping score",
+            "'New Game' resets board and score completely",
+            "Built entirely with vanilla JavaScript – no external libraries"
+        ],
+        "liveUrl": "https://m4ryn4.github.io/tic-tac-toe-random-game-js/",
+        "githubUrl": "https://github.com/M4RYN4/tic-tac-toe-random-game-js",
+        "isLive": true
+    },
+    {
+        "id": 3,
+        "title": "Hangman Game",
+        "image": "src/images/hangman.png",
+        "imageAlt": "Screenshot of Hangman word-guessing game",
+        "technologies": ["html", "css", "flexbox", "javascript", "responsive", "accessibility"],
+        "description": "A classic Hangman word-guessing game where players try to identify a hidden word before running out of guesses. Built entirely with vanilla JavaScript – no external libraries used. Designed with accessibility in mind, including keyboard navigation and clear visual feedback.",
+        "features": [
+            "Random word selection with a hint system to assist players",
+            "Interactive on-screen keyboard and full keyboard support",
+            "Visual tracking of incorrect guesses (0/6) with win/loss states",
+            "Pure vanilla JavaScript – no external libraries used",
+            "Accessible design with semantic HTML and keyboard support"
+      ],
+        "liveUrl": "https://m4ryn4.github.io/hangman-game-js/",
+        "githubUrl": "https://github.com/M4RYN4/hangman-game-js",
+        "isLive": true
+    },
+    {
+        "id": 4,
+        "title": "Nonograms (Picross) Puzzle Game",
+        "image": "src/images/nonograms.png",
+        "imageAlt": "Screenshot of Nonograms puzzle game with grid and clues",
+        "technologies": ["html", "css", "javascript", "algorithm"],
+        "description": "An interactive Nonograms (also known as Picross or Griddlers) puzzle game where players use number clues to fill cells and reveal hidden pixel-art pictures. Features multiple difficulty levels, a timer, and a smart hint system.",
+        "features": [
+            "Three difficulty levels: Easy (5x5), Medium (10x10), and Hard (15x15)",
+            "15+ unique puzzles with hidden images (animals, objects, and more)",
+            "Timer, move counter, and game controls (Start, Pause, Reset, Random)",
+            "Smart hint system with real-time solution validation",
+            "Pure JavaScript logic – no external libraries or frameworks",
+            "Puzzle validation with auto-check for completed rows/columns"
+    ],
+        "liveUrl": "https://m4ryn4.github.io/nonograms-js/",
+        "githubUrl": "https://github.com/M4RYN4/nonograms-js",
+        "isLive": true
+    },
+    {
+    "id": 5,
+    "title": "Coffee House – Cafe Website",
+    "image": "src/images/coffee-house.jpg",
+    "imageAlt": "Screenshot of Coffee House cafe website homepage",
+    "technologies": ["html", "css", "javascript", "fetch-api", "json", "responsive", "ui-ux"],
+    "description": "A fully responsive, two-page cafe website featuring a custom video hero section, an auto-playing slider, and a dynamic menu. The interactive menu uses the Fetch API to load product data from JSON, rendering a custom modal with real-time price calculations based on user-selected sizes and additives.",
+    "features": [
+       "Custom auto-playing coffee slider with synchronized progress bars",
+        "Dynamic menu page fetching product data from a local JSON file",
+        "Interactive modal rendering with real-time pricing based on sizes/additives",
+        "Category filtering (Coffee, Tea, Dessert) with responsive layouts",
+        "Mobile navigation with animated burger menu",
+        "Responsive design optimized for mobile, tablet, and desktop",
+        "Custom SVG icons and CSS hover transitions",
+        "Accessible UI with keyboard navigation (ESC to close modals)"
+    ],
+    "liveUrl": "https://m4ryn4.github.io/coffee-house-js/",
+    "githubUrl": "https://github.com/M4RYN4/coffee-house-js",
+    "isLive": true
+    },
+    {
+    "id": 6,
+    "title": "CSS Meme Slider",
+    "image": "src/images/css-meme-slider.jpg",
+    "imageAlt": "Screenshot of CSS-only meme slider showing developer humor slides",
+    "technologies": ["html", "css", "flexbox", "responsive"],
+    "description": "A fully functional image slider built entirely with CSS — no JavaScript required. Features smooth transitions, fade-in captions, custom radio button navigation, and a comic-book aesthetic inspired by developer memes.",
+    "features": [
+        "CSS-only slider with 5 slides and radio button navigation",
+        "Smooth horizontal transitions using CSS transforms",
+        "Animated captions with fade-in effect on slide change",
+        "Custom styled dots with hover lift, scale, and rotate effect",
+        "Hover-reveal arrow navigation on left and right sides",
+        "Fully responsive across desktop, tablet, and mobile",
+        "Zero JavaScript — 100% pure CSS implementation"
+    ],
+    "liveUrl": "https://m4ryn4.github.io/css-meme-slider-css/",
+    "githubUrl": "https://github.com/M4RYN4/css-meme-slider-css",
+    "isLive": true
+   },
+  {
+    "id": 7,
+    "title": "Audio Player - Custom Music Player",
+    "image": "src/images/audio-player.jpg",
+    "imageAlt": "Screenshot of custom audio player with album art and controls",
+    "technologies": ["html", "css", "javascript", "html5-audio", "accessibility"],
+    "description": "A fully functional custom audio player built with vanilla JavaScript and the HTML5 &lt;audio&gt; element. Features playlist navigation, seek and volume controls, dynamic album art, and keyboard accessibility — with CC0 music for safe public deployment.",
+    "features": [
+        "Custom play/pause, next/previous, seek, and volume controls",
+        "Dynamic album art and track info display",
+        "Auto-advance to next track when song ends",
+        "Keyboard accessible with ARIA labels and focus states",
+        "Smooth progress bar and volume sliders with accent-color styling"
+    ],
+    "liveUrl": "https://m4ryn4.github.io/audio-player-js/",
+    "githubUrl": "https://github.com/M4RYN4/audio-player-js",
+    "isLive": true
+    },
+    {
+    "id": 8,
+    "title": "Image Gallery – Unsplash API Explorer",
+    "image": "src/images/image-gallery.png",
+    "imageAlt": "Screenshot of image gallery with search functionality and popup viewer",
+    "technologies": ["html", "css", "flexbox","javascript", "unsplash-api", "responsive", "accessibility"],
+    "description": "A dynamic image gallery that fetches random photos and search results from the Unsplash API. Features a live search bar with URL sync, a full-screen popup viewer with prev/next navigation, keyboard and click-outside dismissal, and proper photographer attribution.",
+    "features": [
+        "Fetches 30 random photos from Unsplash API on load",
+        "Live search with query preserved in URL for shareable links",
+        "Full-screen popup viewer with prev/next navigation",
+        "Close popup via button, Escape key, or click outside",
+        "Photographer attribution displayed in the popup",
+        "Keyboard accessible with ARIA labels and focus states",
+        "Clear input button with smart show/hide behavior"
+    ],
+    "liveUrl": "https://m4ryn4.github.io/image-gallery-js/",
+    "githubUrl": "https://github.com/M4RYN4/image-gallery-js",
+    "isLive": true
+   }, 
+    {
+    "id": 9,
+    "title": "Brooklyn Public Library – Digital Library Website",
+    "image": "src/images/brooklyn-library.jpg",
+    "imageAlt": "Screenshot of Brooklyn Public Library website homepage",
+    "technologies": ["html", "css", "flexbox", "javascript", "responsive", "ui-ux", "accessibility"],
+    "description": "A fully responsive digital library website featuring book catalogs by season, user authentication, image slider, coffee shop menu, and library card registration system.",
+    "features": [
+        "Responsive design optimized for all devices (320px – 1440px)",
+        "Interactive image slider with pagination controls",
+        "Seasonal book catalog with radio button filtering (Winter, Spring, Summer, Autumn)",
+        "User authentication system with Login, Register, and Profile modals",
+        "Digital library card registration form with validation",
+        "Coffee shop menu with categorized pricing",
+        "Contact information with phone and email links",
+        "Custom SVG icons and social media integration",
+        "Smooth scroll navigation with sticky header",
+        "Semantic HTML and accessibility features"
+    ],
+    "liveUrl": "https://m4ryn4.github.io/brooklyn-library/",
+    "githubUrl": "https://github.com/M4RYN4/brooklyn-library",
+    "isLive": false,
+    "deployNote": "💡 Deploy this project to GitHub Pages or Netlify to enable the live demo link. This project demonstrates strong full-stack-like skills with authentication, responsive design, and complex UI interactions."
+    }
+]
